@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup Form</title>
+  <script>
+    function check() {
+      if (
+        document.f.username.value == "" ||
+        document.f.email.value == "" ||
+        document.f.password.value == ""
+      ) {
+        alert("All fields required");
+        return false;
+      }
+    }
+  </script>
+</head>
+<body>
+<h2>Facebook Signup</h2>
+<form name="f" action="insert.php" method="post" onsubmit="return check()">
+  <input type="hidden" name="platform" value="Facebook">
+  Username: <input type="text" name="username"><br><br>
+  Email: <input type="email" name="email"><br><br>
+  Password: <input type="password" name="password"><br><br>
+  <input type="submit" value="Signup">
+</form>
+<hr>
+<h2>Instagram Signup</h2>
+<form action="insert.php" method="post" onsubmit="return check()">
+  <input type="hidden" name="platform" value="Instagram">
+  Username: <input type="text" name="username"><br><br>
+  Email: <input type="email" name="email"><br><br>
+  Password: <input type="password" name="password"><br><br>
+  <input type="submit" value="Signup">
+</form>
+<hr>
+<h2>Twitter Signup</h2>
+<form action="insert.php" method="post" onsubmit="return check()">
+  <input type="hidden" name="platform" value="Twitter">
+
+  Username: <input type="text" name="username"><br><br>
+  Email: <input type="email" name="email"><br><br>
+  Password: <input type="password" name="password"><br><br>
+  <input type="submit" value="Signup">
+</form>
+</body>
+</html>
